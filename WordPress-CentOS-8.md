@@ -1,7 +1,7 @@
 # WordPress asennus CentOS 8
 
 ## Asenna kaikki työkalut mitä tarvitset WordPress:iä varten
-'''
+''' 
 dnf install php-mysqlnd php-fpm mariadb-server httpd tar curl php-json
 '''
 ## Avaa HTTP ja HTTPS 
