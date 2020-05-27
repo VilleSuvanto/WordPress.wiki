@@ -10,6 +10,13 @@ firewall-cmd --permanent --zone=public --add-service=http
 firewall-cmd --permanent --zone=public --add-service=https
 firewall-cmd --reload
 ```
+## Aktivoi Mariadb ja httpd
+```
+systemctl start mariadb
+systemctl start httpd
+systemctl enable mariadb
+systemctl enable httpd
+```
 ## Määritä Mariadb salasana
 ```
 mysql_secure_installation
